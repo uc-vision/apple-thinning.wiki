@@ -102,4 +102,4 @@ Based on the game design of the apple thinning stated in https://github.com/uc-v
 | Other player can see your level if on the global ranking chart. | The player compares the correlation between the score and the level. | Feels dominating when having a higher score than upper level player. Feels dominated when having a lower score than lower level player. |
 | There are items that gives you extra time, experience, coin, and score. | The player plans the combination of the items. When she aims to do the serious play to get her highest score, she will use all the items. If this is a practice, she might use less or none items. | Expression. The player will build his own strategy to practice or challenge his best score. |
 
-
+Last Updated: 30/06/2022
