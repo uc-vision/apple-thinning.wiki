@@ -27,14 +27,14 @@ In the game play
 - Game --> GameResults scene transition
 - Storing usernames in a database, establish HTTP connection for username, highest score, current ranking, level, coins.
 - Purchasing items in the game preparation scene with coins
-- Use purchased items in the game play. The costs of items are, Coin boost: 100 coin, Experience point boost: 100 coin, Score +10%: 200 coin, Extra 10 seconds: 300 coin.
+- Use purchased items in the game play. The costs of items are, Coins +10%: 100 coin, Experience point boost: 100 coin, Score +10%: 200 coin, Extra 10 seconds: 300 coin.
 - Persist the item selected so that next time player can use the same item without selecting them again.
 - Give the player 5 seconds for get set ready countdown.
 - 60 seconds game play timer. It should be 70 seconds if the player select +10 seconds item. 
 - Player can pick apples during the game play. 
 - The score is tracked and updated on the score board. 
 - If player can keep picking apple with less than 3 seconds interval, Combo will accumulate. 
-- For each 10 combo, there will be +10% on the score. E.g., At 14 combo, picking the healthy large apple (2pt) worth 2.2 pt. At 20 combo, there will be 2.4pt. 
+- For each combo, there will be +combo% on the score. E.g., At 14 combo, picking the healthy large apple (2pt) worth 2.28 pt. At 20 combo, there will be 2.4pt. 
 - If the player selects the +10% item, the final score will be +10% after the game. 
 - Coin is rewarded in each game play. There is always 100 coins rewarded as the base. On to of that, player's level x 10 coins are rewarded. In the end, if the player have selected the Coin boost item, the total coin will be +10% in the end. E.g, for Level 12 player who bought Coin boost. ((100 coins) + (120 coins)) x 1.1 = 242 coins. 
 - Player can pause the game and exit to the menu or resume. If exit, the player will loose the coins used to buy items. The score will be zero and no experience gained. 
@@ -42,7 +42,7 @@ In the game play
 - Player can elevate and lower the platform she is standing by interacting with the elevate button and lower button. This is for reaching apples in the low and high position. 
 - There is only one tree presented in front of the player. The player needs to thin all the cluster on the tree to go to the next tree. 
 - Definition of finished thinning is "each cluster has not more than 2 apples remaining". 
-- Based on the size and condition of apples in the cluster, the score is defined. Healthy large apple: 2 points, healthy small apple: 1 point, Damaged large/small apples: -3 point (penalty). 
+- Based on the size and condition of apples in the cluster, the score is defined. Healthy large apple: 200 points, healthy small apple: 100 point, Damaged large/small apples: -300 point (penalty). 
 - A finished thinning tree is replace with a new apple tree and presented in front of the player. 
 - After the game as finished, the player is taken into the Game Result Scene.  
 - In the Game Result Scene, you can see the total score, coins, experience point earned.
@@ -62,7 +62,7 @@ In the game play
 - Randomized apple spawning tree
 - Elevatable platform for users stand on including elevate button and lower button attached
 - Pause button during the game
-- Popup with Resume button and Back to Menu button
+- Popup with Resume button and Back to Menu button.
 - Game play GUI (score, remaining time, combo)
 - Game results GUI (total score, coins, experience point)
 - A New Score label on the total score if it is the player's highest score ever. 
@@ -122,4 +122,4 @@ Following Rutger's milestone, the implementation of the game should finish at 12
 - Polishing the GUI aesthesis.
 - Make the app available online (?).
 
-*Last updated 08/07/2022*
+*Last updated July 12th 2022*
