@@ -40,7 +40,7 @@ There are two ranking chart, top ranking (number 1 to 10) and around your rankin
 After hitting play button, users will be taken into the game preparation screen. In the preparation screen, I can see the following:
 
 - Your total coins
-- Togglable item options I can use in the game which consumes coins. (e.g., Coin boost, Extra 10 seconds, Score +10%, Experience point +10%)
+- Togglable item options I can use in the game which consumes coins. (e.g., Coin +10%, Extra 10 seconds, Score +10%, Experience point +10%)
 - Play button
 
 **In the game**
@@ -51,15 +51,17 @@ In the game, the game has the following HUDs:
 - Current score
 - Combo (the combo breaks when players did not pick any apple for 3 seconds)
 - Pause button
+- Pause dialog (prompting Resume or Exit to menu)
+- Confirmation dialog (prompting Cancel or Confirm exit)
 
-In the game play scene, user is standing in a elevatable and stage. The apple trees will rotate automatically when the player finishes thinning all the clusters on a tree. The "finish thinning" is defined as "not more than 2 apple remaining on a cluster left". Players might overthin the cluster which will loos the points.
+In the game play scene, user is standing in a elevatable and stage. The apple trees will rotate automatically when the player finishes thinning all the clusters on a tree. The "finish thinning" is defined as "not more than 2 apple remaining on a cluster left". After the cluster is finished thinning, the cluster is not interactable anymore. The apple cannot be picked not dropped. 
 
 Each apple tree has random apple clusters spawned in random position and numbers. The apple clusters have mixes of four types of apples.
 
-- Healthy large apple (+2 points)
-- Healthy small apple (+1 point)
-- Damaged/diseased large apple (-3 points)
-- Damaged/diseased small apple (-3 points)
+- Healthy large apple (+200 points)
+- Healthy small apple (+100 points)
+- Damaged/diseased large apple (-300 points)
+- Damaged/diseased small apple (-300 points)
 
 The scores of the apples are applied when they are left on the cluster after the cluster is thinned. To get the higher score, the player need to thin the damaged/diseased apples first and leave the healthy and large apple or healthy and small apple if there aren't much large ones. 
 
@@ -102,4 +104,4 @@ Based on the game design of the apple thinning stated in https://github.com/uc-v
 | Other player can see your level if on the global ranking chart. | The player compares the correlation between the score and the level. | Feels dominating when having a higher score than upper level player. Feels dominated when having a lower score than lower level player. |
 | There are items that gives you extra time, experience, coin, and score. | The player plans the combination of the items. When she aims to do the serious play to get her highest score, she will use all the items. If this is a practice, she might use less or none items. | Expression. The player will build his own strategy to practice or challenge his best score. |
 
-Last Updated: 30/06/2022
+*Last updated: July 12th 2022*
