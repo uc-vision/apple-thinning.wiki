@@ -53,6 +53,7 @@ In the game, the game has the following HUDs:
 - Pause button
 - Pause dialog (prompting Resume or Exit to menu)
 - Confirmation dialog (prompting Cancel or Confirm exit)
+- Game flow obstacle (Obstacle that appears before and after the game play time)
 
 In the game play scene, user is standing in a elevatable and stage. The apple trees will rotate automatically when the player finishes thinning all the clusters on a tree. The "finish thinning" is defined as "not more than 2 apple remaining on a cluster left". After the cluster is finished thinning, the cluster is not interactable anymore. The apple cannot be picked not dropped. 
 
@@ -64,6 +65,8 @@ Each apple tree has random apple clusters spawned in random position and numbers
 - Damaged/diseased small apple (-300 points)
 
 The scores of the apples are applied when they are left on the cluster after the cluster is thinned. To get the higher score, the player need to thin the damaged/diseased apples first and leave the healthy and large apple or healthy and small apple if there aren't much large ones. 
+
+The score, combo, and the remaining time are shown on the watches the player is wearing. In this way, player can focus on apple thinning. The game play should not be interrupted by the player turning heads to see a fixed scoreboard.
 
 The apple tree is high, about the twice the height of the player. The player need to press a button UP/DOWN to elevate/lower the stage so that the player can reach the apples. (I am not sure if the platform should be moving automatically or let the player move) 
 
@@ -104,4 +107,4 @@ Based on the game design of the apple thinning stated in https://github.com/uc-v
 | Other player can see your level if on the global ranking chart. | The player compares the correlation between the score and the level. | Feels dominating when having a higher score than upper level player. Feels dominated when having a lower score than lower level player. |
 | There are items that gives you extra time, experience, coin, and score. | The player plans the combination of the items. When she aims to do the serious play to get her highest score, she will use all the items. If this is a practice, she might use less or none items. | Expression. The player will build his own strategy to practice or challenge his best score. |
 
-*Last updated: July 12th 2022*
+*Last updated: July 21st 2022*
