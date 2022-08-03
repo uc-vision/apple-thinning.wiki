@@ -44,11 +44,11 @@ Rule 4: Leave apples with more sun exposure
 
 ## Points to clarify with apple farmers
 
-1. The four apple thinning rules are ordered in the priority and meeting the higher priority brings larger incentives. Are they the right priority?
+1. The four apple thinning rules are ordered in the priority and meeting the higher priority brings larger incentives. Are they the right priority? And are the incentives in the right scale?
 2. About Rule 1, does the number of apples should be left on the cluster right? Is there are more complicated rules for the final cluster size?
-3. If the number of apples to leave on cluster changes, is it important for the training system to handle the functionality to configure the number?
+3. If the number of apples to leave on cluster changes, is it important for the training system to handle the functionality to configure the number? If so, how important is this rule among others?
 4. For Rule 2, how heavy should I penalize when leaving a damaged apple?
 5. For Rule 3, a large apple gives twice the points of small apples. Is this scale appropriate?
-6. I did not create a rule of distances between clusters, such as having clusters apart for about 15 cm or more. Does the rule should be included or not as high priority as Rule 4?
-7. Is there any other rules that are important and missing from the list?
+6. I did not create a rule of distances between clusters, such as having clusters apart for about 15 cm or more. How important is the rule among the other rules. 
+7. Is there any other rules that but important and missing from the list?
 8. Please leave any comments if you have any.
