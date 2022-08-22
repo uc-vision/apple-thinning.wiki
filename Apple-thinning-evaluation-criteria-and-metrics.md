@@ -51,7 +51,7 @@ Rule 4: Leave fruitlets with more sun exposure
 
 **Visual representation of the feedbacks**
 
-There will be positive and negative visual effect based on whether or not following the rules. 
+There will be positive and negative visual effect based on whether or not following the rules. Each cluster will have a collapsible GUI board for the feedback. It will brief explain which rules passed and which rules failed. 
 
 Rule 1: Thin down each cluster into two fruitlets
 
@@ -68,8 +68,12 @@ Rule 3: Remove smaller fruitlets and leave larger fruitlets
 The visual feedbacks on the Rule 3 is only available once the cluster passes both Rule 1 and Rule 2. This means there will be exactly two healthy apples on the cluster that shows the following feedback.
 
 - Two large fruitlets left --> If also has a fruitlet or two passing Rule 4, show three stars ⭐⭐⭐ below the cluster, otherwise two stars ⭐⭐
-- One large fruitlet and one small fruitlet --> If also has a fruitlet or two passing Rule 4, show three stars ⭐⭐ below the cluster, otherwise two stars ⭐
-- Two small fruitlets left --> If 
+- One large fruitlet and one small fruitlet --> If also has a fruitlet or two passing Rule 4, show two stars ⭐⭐ below the cluster, otherwise one star ⭐
+- Two small fruitlets left --> If also has a fruitlet or two passing Rule 4, show three stars ⭐ below the cluster, otherwise no star
+
+Rule 4: Leave fruitlets with more sun exposure
+
+- Fruitlet in the top part of cluster left --> Shining effect on the fruitlet and contribute +1 star ⭐ (see the previous rule)
 
 **Points I would like to have clarification**
 
