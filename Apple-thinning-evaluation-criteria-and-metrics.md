@@ -10,8 +10,11 @@ In the game, there are four types of fruitlets growing in a tree:
 The player needs to thin fruitlets by following these rules:
 
 Rule 1. Thin down each cluster into two fruitlets
+
 Rule 2. Remove damaged/diseased fruitlets and leave healthy fruitlets
+
 Rule 3. Remove smaller fruitlets and leave larger fruitlets
+
 Rule 4. Leave fruitlets with more sun exposure
 
 These rules are ordered in priority. The top rules are the most important and not following the impacts of the rule the outcome the most.
@@ -45,6 +48,28 @@ Rule 3: Remove smaller fruitlets and leave larger fruitlets
 Rule 4: Leave fruitlets with more sun exposure
 
 - The number of fruitlets left under strong sun exposure
+
+**Visual representation of the feedbacks**
+
+There will be positive and negative visual effect based on whether or not following the rules. 
+
+Rule 1: Thin down each cluster into two fruitlets
+
+- Cluster that is thinned down to the right number (two) --> If Rule 2 also passes, show a green tick mark ✔️ above it.
+- Cluster that is overthinned, under-thinned, or missed --> Show a red exclamation mark ❗ above it. 
+
+Rule 2: Number of damaged fruitlets left
+
+- Cluster with damaged fruitlet left --> Have flies buzzing around the diseased apple and show a yellow exclamation icon ⚠️ above it.
+- Cluster without any damaged fruitlet left --> If Rule 1 also passes, show a green tick mark ✔️ above it. 
+
+Rule 3: Remove smaller fruitlets and leave larger fruitlets
+
+The visual feedbacks on the Rule 3 is only available once the cluster passes both Rule 1 and Rule 2. This means there will be exactly two healthy apples on the cluster that shows the following feedback.
+
+- Two large fruitlets left --> If also has a fruitlet or two passing Rule 4, show three stars ⭐⭐⭐ below the cluster, otherwise two stars ⭐⭐
+- One large fruitlet and one small fruitlet --> If also has a fruitlet or two passing Rule 4, show three stars ⭐⭐ below the cluster, otherwise two stars ⭐
+- Two small fruitlets left --> If 
 
 **Points I would like to have clarification**
 
